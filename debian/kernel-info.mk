@@ -237,7 +237,7 @@ BUILD_PATH = /usr/bin/
 # Extra packages to add to the Build-Depends section. Mainline builds
 # can have this section empty, unless cross-building.
 # The default is enough to install the Android toolchain, including clang.
-DEB_TOOLCHAIN = linux-initramfs-halium-generic:arm64, binutils-aarch64-linux-gnu, gcc-aarch64-linux-gnu, gcc, g++-aarch64-linux-gnu, libgcc-aarch64-linux-gnu, g++
+DEB_TOOLCHAIN = linux-initramfs-halium-generic:arm64, binutils-aarch64-linux-gnu, gcc-aarch64-linux-gnu, gcc, g++-aarch64-linux-gnu, g++
 
 # Where we're building on
 DEB_BUILD_ON = amd64
