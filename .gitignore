@@ -75,6 +75,9 @@ modules.order
 #
 # Debian directory (make deb-pkg)
 #
+debian/changelog
+debian/control
+debian/path-override
 #
 # Snap directory (make snap-pkg)
 #

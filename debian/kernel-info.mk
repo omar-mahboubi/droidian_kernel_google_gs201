@@ -31,7 +31,7 @@ DEVICE_FULL_NAME = Google Pixel 7a
 KERNEL_CONFIG_USE_FRAGMENTS = 1
 
 # Enable kernel config device extra fragments
-KERNEL_CONFIG_EXTRA_FRAGMENTS = droidian.config halium.config
+KERNEL_CONFIG_EXTRA_FRAGMENTS =
 
 # Whether to use diffconfig to generate the device-specific configuration.
 # If you enable this, you should set KERNEL_CONFIG_USE_FRAGMENTS to 1.
@@ -216,7 +216,7 @@ BUILD_TRIPLET = aarch64-linux-gnu-
 BUILD_CLANG_TRIPLET = aarch64-linux-gnu-
 
 # The compiler to use. Recent Android kernels are built with clang.
-BUILD_CC = gcc
+BUILD_CC = aarch64-linux-gnu-gcc
 
 # Use llvm instead of gcc. Recent Android kernels (past android 12) need llvm.
 BUILD_LLVM = 0
@@ -249,4 +249,4 @@ DEB_BUILD_FOR = arm64
 KERNEL_ARCH = arm64
 
 # Kernel target to build
-KERNEL_BUILD_TARGET = Image.lz4 google/dtbo.img dtbs
+KERNEL_BUILD_TARGET =
